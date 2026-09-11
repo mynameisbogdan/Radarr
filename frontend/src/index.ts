@@ -1,6 +1,6 @@
 import './polyfills';
-import 'Styles/globals.css';
-import './index.css';
+import 'Styles/globals.module.css';
+import './index.module.css';
 
 const initializeUrl = `${
   window.Radarr.urlBase

@@ -8,10 +8,10 @@ const cssVarsFiles = [
 ].map(require.resolve);
 
 const mixinsFiles = [
-  'frontend/src/Styles/Mixins/cover.css',
-  'frontend/src/Styles/Mixins/linkOverlay.css',
-  'frontend/src/Styles/Mixins/scroller.css',
-  'frontend/src/Styles/Mixins/truncate.css'
+  'frontend/src/Styles/Mixins/cover.module.css',
+  'frontend/src/Styles/Mixins/linkOverlay.module.css',
+  'frontend/src/Styles/Mixins/scroller.module.css',
+  'frontend/src/Styles/Mixins/truncate.module.css'
 ];
 
 module.exports = {
