@@ -139,5 +139,8 @@ export default defineConfig({
 
   css: {
     postcss: path.resolve(__dirname, 'frontend'),
+    modules: {
+      generateScopedName: '[name]_[local]_[hash:base64:5]',
+    },
   },
 });
