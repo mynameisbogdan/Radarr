@@ -57,6 +57,7 @@ namespace NzbDrone.Core.ImportLists.TMDb.Popular
             {
                 case (int)TMDbPopularListType.Theaters:
                     requestBuilder
+                        .AddQueryParam("sort_by", "popularity.desc")
                         .AddQueryParam("primary_release_date.gte", threeMonthsAgo)
                         .AddQueryParam("primary_release_date.lte", todaysDate);
                     break;
@@ -68,6 +69,7 @@ namespace NzbDrone.Core.ImportLists.TMDb.Popular
                     break;
                 case (int)TMDbPopularListType.Upcoming:
                     requestBuilder
+                        .AddQueryParam("sort_by", "popularity.desc")
                         .AddQueryParam("primary_release_date.gte", todaysDate)
                         .AddQueryParam("primary_release_date.lte", threeMonthsFromNow);
                     break;
