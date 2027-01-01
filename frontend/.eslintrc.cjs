@@ -13,7 +13,7 @@ const dirs = fs
   .map((dirent) => dirent.name)
   .join('|');
 
-module.exports = {
+export default {
   root: true,
 
   parser: '@babel/eslint-parser',

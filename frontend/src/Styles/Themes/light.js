@@ -11,7 +11,7 @@ const pink = '#ff69b4';
 const lightGray = '#ddd';
 const defaultColor = '#333';
 
-module.exports = {
+export default {
   textColor: '#515253',
   defaultColor,
   disabledColor: '#999',
